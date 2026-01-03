@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="app_one.FormView">
+        <div class="container">
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <!-- Inputs Row -->
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label class="form-label">Name</label>
+                            <input
+                                class="form-control"
+                                t-model="state.name"
+                                placeholder="Enter Property Name"
+                            />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Postcode</label>
+                            <input
+                                class="form-control"
+                                t-model="state.postcode"
+                                placeholder="Enter Property Postcode"
+                            />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Date Availability</label>
+                            <input
+                                class="form-control"
+                                t-model="state.date_availability"
+                                type="date"
+                            />
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="d-flex justify-content-end gap-2 mt-4">
+                        <button
+                            class="btn btn-primary"
+                            t-on-click="createRecord"
+                        >
+                            Save
+                        </button>
+                        <button
+                            class="btn btn-outline-secondary"
+                            t-on-click="cancel"
+                        >
+                            Cancel
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>
